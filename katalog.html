@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katalog Koleksi | Ananda Pustaka</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-book-open-reader"></i></div>
+        <div class="logo-text">Ananda Pustaka<span>UPT Perpustakaan Digital</span></div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu"><i class="fa-solid fa-bars"></i></button>
+      <nav>
+        <ul id="navMenu">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="katalog.html" class="active">Katalog</a></li>
+          <li><a href="layanan.html">Layanan</a></li>
+          <li><a href="berita.html">Berita</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="pustakawan.html">Pustakawan</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <div class="container">
+        <h1>Katalog Koleksi (OPAC)</h1>
+        <p>Daftar 10 koleksi buku beserta cover dan metadata perpustakaan.</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="container">
+        <div class="filter-bar">
+          <input type="text" id="searchInput" placeholder="Cari judul buku atau nama pengarang..." aria-label="Cari Koleksi" />
+          <select id="categoryFilter" aria-label="Filter Kategori">
+            <option value="all">Semua Bidang</option>
+            <option value="Ilmu Perpustakaan">Ilmu Perpustakaan</option>
+            <option value="Ilmu Sosial">Ilmu Sosial</option>
+            <option value="Novel Populer dan Viral">Novel Populer dan Viral</option>
+          </select>
+        </div>
+
+        <div class="grid-3" id="bookGrid">
+          <article class="card book-card" data-title="Pengantar Ilmu Perpustakaan" data-author="Sulistyo Basuki" data-category="Ilmu Perpustakaan">
+            <img src="Pengantar_Ilmu_Perpustakaan.jpg" alt="Cover Pengantar Ilmu Perpustakaan" class="card-img" />
+            <div class="card-body">
+              <span class="badge">Ilmu Perpustakaan</span>
+              <h3>1. Pengantar Ilmu Perpustakaan</h3>
+              <p class="meta">
+                <strong>Pengarang:</strong> Sulistyo Basuki<br />
+                <strong>Penerbit:</strong> Universitas Terbuka<br />
+                <strong>Tahun:</strong> 2022<br />
+                <strong>ISBN:</strong> 978-623-312-690-8<br />
+                <strong>Tebal:</strong> 672 halaman<br />
+                <strong>Bahasa:</strong> Indonesia<br />
+                <strong>Jenis:</strong> Buku teks<br />
+                <strong>Klasifikasi DDC:</strong> 020
+              </p>
+            </div>
+          </article>
+
+          <article class="card book-card" data-title="Manajemen Perpustakaan" data-author="Priyono Darmanto dan Nur Syamsiah" data-category="Ilmu Perpustakaan">
+            <img src="Manajemen_Perpustakaan.jpg" alt="Cover Manajemen Perpustakaan" class="card-img" />
+            <div class="card-body">
+              <span class="badge">Ilmu Perpustakaan</span>
+              <h3>2. Manajemen Perpustakaan</h3>
+              <p class="meta">
+                <strong>Pengarang:</strong> Priyono Darmanto dan Nur Syamsiah<br />
+                <strong>Penerbit:</strong> Bumi Aksara<br />
+                <strong>Tahun:</strong> 2020 (edisi cetak yang tercatat)<br />
+                <strong>ISBN:</strong> 978-602-217-704-3<br />
+                <strong>Tebal:</strong> 132 halaman<br />
+                <strong>Bahasa:</strong> Indonesia<br />
+                <strong>Jenis:</strong> Buku nonfiksi<br />
+                <strong>Klasifikasi DDC:</strong> 025.1
+              </p>
+            </div>
+          </article>
+
+          <article class="card book-card" data-title="Manajemen Perpustakaan: Penerapan TQM dan CRM" data-author="Elva Rahmah, Marlini, dan Gustina Erlianti" data-category="Ilmu Perpustakaan">
+            <img src="Manajemen_Perpustakaan_Penerapan.jpg" alt="Cover Manajemen Perpustakaan: Penerapan TQM dan CRM" class="card-img" />
+            <div class="card-body">
+              <span class="badge">Ilmu Perpustakaan</span>
+              <h3>3. Manajemen Perpustakaan: Penerapan TQM dan CRM</h3>
+              <p class="meta">
+                <strong>Pengarang:</strong> Elva Rahmah, Marlini, dan Gustina Erlianti<br />
+                <strong>Penerbit:</strong> Rajawali Pers<br />
+                <strong>Tahun:</strong> 2019<br />
+                <strong>ISBN:</strong> 978-602-425-643-2<br />
+                <strong>Tebal:</strong> 204 halaman<br />
+                <strong>Bahasa:</strong> Indonesia<br />
+                <strong>Jenis:</strong> Buku referensi<br />
+                <strong>Klasifikasi DDC:</strong> 025.1
+              </p>
+            </div>
+          </article>
+
+          <article class="card book-card" data-title="Pengantar Ilmu Sosial: Sebuah Kajian Pendekatan Struktural" data-author="Dadang Supardan" data-category="Ilmu Sosial">
+            <img src="Pengantar_Ilmu_Sosial_Ida.jpg" alt="Cover Pengantar Ilmu Sosial: Sebuah Kajian Pendekatan Struktural" class="card-img" />
+            <div class="card-body">
+              <span class="badge">Ilmu Sosial</span>
+              <h3>4. Pengantar Ilmu Sosial: Sebuah Kajian Pendekatan Struktural</h3>
+              <p class="meta">
+                <strong>Pengarang:</strong> Dadang Supardan<br />
+                <strong>Penerbit:</strong> Bumi Aksara<br />
+                <strong>Tahun:</strong> 2009<br />
+                <strong>ISBN:</strong> 978-979-010-308-5<br />
+                <strong>Tebal:</strong> 654 halaman<br />
+                <strong>Bahasa:</strong> Indonesia<br />
+                <strong>Jenis:</strong> Buku referensi<br />
+                <strong>Klasifikasi DDC:</strong> 300
+              </p>
+            </div>
+          </article>
+
+          <article class="card book-card" data-title="Pengantar Ilmu Sosial" data-author="Ida Bagus Made Astawa" data-category="Ilmu Sosial">
+            <img src="Pengantar_Ilmu_Sosial.jpg" alt="Cover Pengantar Ilmu Sosial" class="card-img" />
+            <div class="card-body">
+              <span class="badge">Ilmu Sosial</span>
+              <h3>5. Pengantar Ilmu Sosial</h3>
+              <p class="meta">
+                <strong>Pengarang:</strong> Ida Bagus Made Astawa<br />
+                <strong>Penerbit:</strong> Rajawali Pers<br />
+                <strong>Tahun:</strong> 2017<br />
+                <strong>ISBN:</strong> 978-602-425-184-0<br />
+                <strong>Tebal:</strong> 278 halaman<br />
+                <strong>Bahasa:</strong> Indonesia<br />
+                <strong>Jenis:</strong> Buku ajar<br />
+                <strong>Klasifikasi DDC:</strong> 300
+              </p>
+            </div>
+          </article>
+
+          <article class="card book-card" data-title="Buku Ajar Sosiologi Komunikasi" data-author="Andhita Risko Faristiana" data-category="Ilmu Sosial">
+            <img src="Sosiologi_Komunikasi.jpg" alt="Cover Buku Ajar Sosiologi Komunikasi" class="card-img" />
+            <div class="card-body">
+              <span class="badge">Ilmu Sosial</span>
+              <h3>6. Buku Ajar Sosiologi Komunikasi</h3>
+              <p class="meta">
+                <strong>Pengarang:</strong> Andhita Risko Faristiana<br />
+                <strong>Penerbit:</strong> Numerasia<br />
+                <strong>Tahun:</strong> Tidak dicantumkan pada halaman penerbit<br />
+                <strong>ISBN:</strong> 978-623-92581-0-8<br />
+                <strong>Tebal:</strong> 145 halaman<br />
+                <strong>Bahasa:</strong> Indonesia<br />
+                <strong>Jenis:</strong> Buku ajar<br />
+                <strong>Klasifikasi DDC:</strong> 302.2
+              </p>
+            </div>
+          </article>
+
+          <article class="card book-card" data-title="Seporsi Mie Ayam Sebelum Mati" data-author="Brian Khrisna" data-category="Novel Populer dan Viral">
+            <img src="Seporsi_Mie_Ayam_Sebelum_Mati.jpg" alt="Cover Seporsi Mie Ayam Sebelum Mati" class="card-img" />
+            <div class="card-body">
+              <span class="badge">Novel Populer dan Viral</span>
+              <h3>7. Seporsi Mie Ayam Sebelum Mati</h3>
+              <p class="meta">
+                <strong>Pengarang:</strong> Brian Khrisna<br />
+                <strong>Penerbit:</strong> Grasindo<br />
+                <strong>Tahun:</strong> 2025<br />
+                <strong>ISBN:</strong> 978-602-05-3132-8<br />
+                <strong>Tebal:</strong> 210 halaman<br />
+                <strong>Bahasa:</strong> Indonesia<br />
+                <strong>Jenis:</strong> Novel / fiksi<br />
+                <strong>Klasifikasi DDC:</strong> 899.221 3
+              </p>
+            </div>
+          </article>
+
+          <article class="card book-card" data-title="Laut Bercerita" data-author="Leila S. Chudori" data-category="Novel Populer dan Viral">
+            <img src="Laut_Bercerita.jpg" alt="Cover Laut Bercerita" class="card-img" />
+            <div class="card-body">
+              <span class="badge">Novel Populer dan Viral</span>
+              <h3>8. Laut Bercerita</h3>
+              <p class="meta">
+                <strong>Pengarang:</strong> Leila S. Chudori<br />
+                <strong>Penerbit:</strong> Kepustakaan Populer Gramedia (KPG)<br />
+                <strong>Tahun:</strong> 2017<br />
+                <strong>ISBN:</strong> 978-602-424-694-5<br />
+                <strong>Tebal:</strong> 379 halaman<br />
+                <strong>Bahasa:</strong> Indonesia<br />
+                <strong>Jenis:</strong> Novel / fiksi sejarah<br />
+                <strong>Klasifikasi DDC:</strong> 899.221 3
+              </p>
+            </div>
+          </article>
+
+          <article class="card book-card" data-title="3726 MDPL" data-author="Nurwina Sari" data-category="Novel Populer dan Viral">
+            <img src="3726_MDPL.jpg" alt="Cover 3726 MDPL" class="card-img" />
+            <div class="card-body">
+              <span class="badge">Novel Populer dan Viral</span>
+              <h3>9. 3726 MDPL</h3>
+              <p class="meta">
+                <strong>Pengarang:</strong> Nurwina Sari<br />
+                <strong>Penerbit:</strong> Romancious<br />
+                <strong>Tahun:</strong> 2024<br />
+                <strong>ISBN:</strong> 978-623-310-259-9<br />
+                <strong>Tebal:</strong> 280 halaman<br />
+                <strong>Bahasa:</strong> Indonesia<br />
+                <strong>Jenis:</strong> Novel / fiksi<br />
+                <strong>Klasifikasi DDC:</strong> 895 (nomor pada katalog sumber)
+              </p>
+            </div>
+          </article>
+
+          <article class="card book-card" data-title="Pulang" data-author="Leila S. Chudori" data-category="Novel Populer dan Viral">
+            <img src="Pulang.jpg" alt="Cover Pulang" class="card-img" />
+            <div class="card-body">
+              <span class="badge">Novel Populer dan Viral</span>
+              <h3>10. Pulang</h3>
+              <p class="meta">
+                <strong>Pengarang:</strong> Leila S. Chudori<br />
+                <strong>Penerbit:</strong> Kepustakaan Populer Gramedia (KPG)<br />
+                <strong>Tahun:</strong> 2022<br />
+                <strong>ISBN:</strong> 978-602-424-275-6<br />
+                <strong>Tebal:</strong> 461 halaman<br />
+                <strong>Bahasa:</strong> Indonesia<br />
+                <strong>Jenis:</strong> Novel / fiksi sejarah<br />
+                <strong>Klasifikasi DDC:</strong> 899.221 3
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Ananda Pustaka</h4>
+          <p>Jalan Merbabu, Kelurahan New Village, Kecamatan Kota Baru, Salatiga, Jawa Tengah. Buka Senin–Jumat pukul 08.00–16.00 WIB.</p>
+        </div>
+        <div>
+          <h4>Navigasi Cepat</h4>
+          <ul>
+            <li><a href="profil.html">Profil Lembaga</a></li>
+            <li><a href="katalog.html">Katalog Koleksi</a></li>
+            <li><a href="layanan.html">Layanan Informasi</a></li>
+            <li><a href="pustakawan.html">Pustakawan</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontak</h4>
+          <ul>
+            <li><i class="fa-solid fa-phone"></i> 0812-3456-7890</li>
+            <li><i class="fa-solid fa-envelope"></i> info@anandapustaka.id</li>
+            <li><i class="fa-brands fa-instagram"></i> @anandapustaka</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Ananda Pustaka. Seluruh Hak Cipta Dilindungi.
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

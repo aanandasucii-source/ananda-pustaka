@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeri | Ananda Pustaka</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-book-open-reader"></i></div>
+        <div class="logo-text">Ananda Pustaka<span>UPT Perpustakaan Digital</span></div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu"><i class="fa-solid fa-bars"></i></button>
+      <nav>
+        <ul id="navMenu">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="katalog.html">Katalog</a></li>
+          <li><a href="layanan.html">Layanan</a></li>
+          <li><a href="berita.html">Berita</a></li>
+          <li><a href="galeri.html" class="active">Galeri</a></li>
+          <li><a href="pustakawan.html">Pustakawan</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <div class="container">
+        <h1>Galeri Fasilitas & Kegiatan</h1>
+        <p>Klik pada gambar untuk memperbesar tampilan dokumentasi Ananda Pustaka.</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="container">
+        <div class="grid-3">
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=80" alt="Ruang Koleksi Utama" />
+            <div class="gallery-caption">Ruang Koleksi Utama</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=80" alt="Lorong Rak Referensi" />
+            <div class="gallery-caption">Lorong Rak Referensi</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="Ruang Diskusi Kelompok" />
+            <div class="gallery-caption">Ruang Diskusi Kelompok</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=80" alt="Sudut Baca Santai" />
+            <div class="gallery-caption">Sudut Baca Santai</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=80" alt="Koleksi Buku Sastra" />
+            <div class="gallery-caption">Koleksi Buku Sastra</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=80" alt="Pojok Literasi Digital" />
+            <div class="gallery-caption">Pojok Literasi Digital</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="modal" id="lightboxModal">
+      <span class="modal-close" id="modalClose">&times;</span>
+      <img id="lightboxImg" src="" alt="Preview Gambar" />
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-bottom">
+        &copy; 2026 Ananda Pustaka. Seluruh Hak Cipta Dilindungi.
+        <!-- Perpustakaan Digital Bejo Slamet -->
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
